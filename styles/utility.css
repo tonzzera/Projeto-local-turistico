@@ -1,0 +1,12 @@
+.purple{
+    color:var(--accent-purple)
+}
+.pink{
+    color: var(--accent-pink);
+}
+.orange{
+    color:var(--accent-orange);
+}
+.blue{
+    color: var(--accent-blue);
+}
